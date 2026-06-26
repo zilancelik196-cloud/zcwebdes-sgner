@@ -1,0 +1,154 @@
+body{margin:0;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif ;
+    background: #f2f2f2;}
+
+.container{display:flex;
+    padding-left: 0%;
+            flex-direction:column;
+            height:19vh;}
+.header{background: #101625;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        color:#ffffff;
+        padding: 65px;
+        font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+        font-size: 20px;
+        
+        }
+        .logo{
+                width: 100px;
+        }
+.main{display:block;
+        
+       }
+
+.sidebar{width:220px;
+        background: #2c2f33;
+        padding:20px;}
+.sidebar h3{color:#fff;
+            margin-bottom:20px;
+            font-size:18px;}
+
+.menu a{display:inline-block;
+        color:#f1f0f0;
+        text-decoration: none;
+        padding:20px;
+        margin-bottom:8px;
+        border-radius:5px;}
+
+.menu a:hover{background: #101625;}
+
+.content{display:block;
+    color:#101625;
+        flex:1;
+        padding:29px;
+        background: #ffffff;
+    font-size: 20px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;;}
+        
+.content h2{margin-top:0;
+            color:#101625}
+     
+.cards{display:flex;
+        font-size: medium;
+        font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+        gap:20px;
+        margin-top:20px;
+        color: #2f485e;
+    }
+.card{background: #f7f7f7;
+        padding:20px;
+        border-radius:10px;
+        flex:1;
+color:#913030;}
+
+  .content h2{
+    color: #f1f0f0;
+                  margin-bottom: 0px;
+                      font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+        font-size: 20px;
+        }
+        .content p{
+                margin-top: 0px;
+        }
+        h1{
+                text-align: center;
+                font-size: 25px;
+                font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+                font-weight: bold;
+                color: #1a3143;
+
+        }
+     h4{
+         
+                text-align: center;
+                max-width: 600px;
+                margin: 0 auto;
+                line-height: 1.5;
+                gap: 0px;
+ }
+ .foto-galeri {
+    display: flex;         /* Yan yana dizilimi sağlar */
+    gap: 15px;             /* Fotoğraflar arası boşluk */
+    max-width: 900px;      /* Sayfadaki genişliği (istediğin gibi ayarla) */
+    margin: 20px auto;     /* Ortalamayı sağlar */
+    height: 400px;         /* Galeri yüksekliği */
+}
+
+.buyuk-foto {
+    flex: 2;               /* Büyük olanın daha geniş durmasını sağlar */
+}
+
+.buyuk-foto img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;     /* Fotoğrafın bozulmadan kutuyu doldurmasını sağlar */
+    border-radius: 10px;   /* Köşeleri yumuşatır */
+}
+
+.kucuk-fotolar {
+    flex: 1;               /* Küçük olanların alanını belirler */
+    display: flex;
+    flex-direction: column; /* Küçükleri alt alta dizer */
+    gap: 15px;             /* İki küçük fotoğraf arası boşluk */
+}
+
+.kucuk-fotolar img {
+    width: 100%;
+    height: calc(50% - 7.5px); /* İki fotoğrafın eşit bölünmesini sağlar */
+    object-fit: cover;
+    border-radius: 10px;
+}
+.akan-serit {
+    width: 100%;
+    overflow: hidden;
+    background: #40425a; /* İstersen tasarımındaki turkuazı kullanabilirsin */
+    color: white;
+    padding: 20px 0;
+    margin-top: 30px;
+    display: flex;
+}
+
+.serit-icerik {
+    display: flex;
+    white-space: nowrap;
+    animation: akis-hizi 15s linear infinite; /* Hızı buradan ayarlayabilirsin */
+}
+
+.serit-icerik span {
+    font-size: 22px;
+    font-weight: bold;
+    font-family: sans-serif;
+    padding-right: 50px; /* Kelimeler arası boşluk */
+}
+
+/* Hareket ayarı */
+@keyframes akis-hizi {
+    from {
+        transform: translateX(0);
+    }
+    to {
+        transform: translateX(-50%); /* Yazının yarısı kayınca döngü başa sarar */
+    }
+}
